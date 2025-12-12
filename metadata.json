@@ -1,0 +1,5 @@
+{
+  "name": "Copy of TalentScout AI",
+  "description": "An intelligent recruitment platform that parses resumes, matches candidates to job descriptions, and provides actionable insights using Gemini AI.",
+  "requestFramePermissions": []
+}
